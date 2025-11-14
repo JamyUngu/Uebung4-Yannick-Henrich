@@ -1,4 +1,4 @@
-public class H8 {
+public class H2_main {
     public static void main(String[] args){
     boolean x,y;
     boolean a,b,c;
