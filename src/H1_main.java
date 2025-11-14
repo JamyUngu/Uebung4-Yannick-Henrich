@@ -1,35 +1,29 @@
-public class H4 {
+public class H7 {
     public static void main(String[] args){
-        double guthaben = -100, monEingang = 200;
-        int rating = -2;
-        boolean warnhinweis = false, negativ = false;
+    int zone = 8;
+    double preis = 0;
 
-        if(guthaben < 0){
-            negativ = true;
-            if(monEingang >= guthaben){
-                rating = rating + 1;
-            }
-            else{
-                rating = rating - 1;
-                if(rating < 0){
-                    warnhinweis = true;
-                }
-                else{
-                    warnhinweis = false;
-                }
-            }
-        }
-        else if(guthaben > 0){
-            rating = rating + 3;
-        }
-        else{
-            rating = rating + 2;
-        }
-        System.out.print("Ist ihr konto Negativ?: ");
-        System.out.println(negativ);
-        System.out.print(" Ihr rating liegt bei: ");
-        System.out.println(rating);
-        System.out.print(" Haben sie eine Warnhinweis: " );
-        System.out.println(warnhinweis);
+    switch(zone){
+        case 0:
+        preis = 0;
+        break;
+        case 5:
+        preis = preis + 0.7;
+        case 4:
+        preis = preis + 0.25;
+        case 3 :
+        preis = preis + 0.25;
+        case 2:
+        preis = preis + 0.35;
+        case 1:
+        preis = preis + 2;
+        break;
+        case 6:
+        preis = 4;
+        break;
+        default:
+        preis = 4;
     }
+    System.out.print(preis);
+}
 }

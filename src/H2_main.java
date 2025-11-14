@@ -1,14 +1,48 @@
-public class H5 {
+public class H8 {
     public static void main(String[] args){
-        int jahr = 2025;
-        boolean schalt = false;
+    boolean x,y;
+    boolean a,b,c;
+    int input = 1;
 
-        if((jahr % 4 == 0 && jahr % 100 != 0) || jahr % 400 == 0){
-        schalt = true;    
-        }
-        else{
-            schalt = false;
-        }
-        System.out.println(schalt);
+    if (input == 10 || input == 11){
+        x = true;
+    }
+    else{
+        x = false;
+    }
+
+    if (input == 11 || input == 1){
+        y = true;
+    }
+    else{
+        y = false;
+    }
+
+    if(x == true && y == true){
+        a = true;
+        b = false;
+        c = false;
+    }
+    else if(x == true && y == false){
+        a = false;
+        b = true;
+        c = true;
+    }
+    else if(x == false && y == true){
+        a = false;
+        b = true;
+        c = false;
+    }
+    else{
+        a = false;
+        b = false;
+        c = true;
+    }
+
+    System.out.println(x);
+    System.out.println(y);
+    System.out.println(a);
+    System.out.println(b);
+    System.out.println(c);
     }
 }
